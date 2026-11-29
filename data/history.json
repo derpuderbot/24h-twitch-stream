@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:56:06.911Z",
+  "updatedAt": "2026-11-29T01:56:06.195Z",
   "samples": [
     {
       "bucket": 1993102,
@@ -1662,6 +1662,22 @@
           "followers": null,
           "viewers": 11,
           "isLive": true
+        }
+      }
+    },
+    {
+      "bucket": 1995463,
+      "timestamp": "2026-11-29T01:56:06.195Z",
+      "channels": {
+        "kevone2107": {
+          "followers": 727,
+          "viewers": 0,
+          "isLive": false
+        },
+        "sgt_buddie": {
+          "followers": null,
+          "viewers": 0,
+          "isLive": false
         }
       }
     }

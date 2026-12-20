@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:50:28.126Z",
+  "updatedAt": "2026-12-20T16:12:48.722Z",
   "clips": [
     {
       "id": "LaconicHumbleWitchLeeroyJenkins-KWHwmmYGoURMu4FO",
@@ -30,6 +30,21 @@
       "duration": 60,
       "language": "de",
       "streamer": "KevOne2107"
+    },
+    {
+      "id": "BraveNeighborlyStorkDogFace-3CQhZ4b2xOeZGe8U",
+      "url": "https://www.twitch.tv/sgt_buddie/clip/BraveNeighborlyStorkDogFace-3CQhZ4b2xOeZGe8U",
+      "embed_url": "https://clips.twitch.tv/embed?clip=BraveNeighborlyStorkDogFace-3CQhZ4b2xOeZGe8U",
+      "title": "Nicht kippen oder nicht rammen",
+      "creator_name": "Sgt_Buddie",
+      "broadcaster_name": "Sgt_Buddie",
+      "game_name": "",
+      "view_count": 13,
+      "created_at": "2026-12-15T01:25:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c9c00fa6-9878-4f1c-8264-383958171890/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "language": "de",
+      "streamer": "Sgt_Buddie"
     },
     {
       "id": "FantasticInterestingBeeBloodTrail-TmlJ5a4vbQ43f1GZ",

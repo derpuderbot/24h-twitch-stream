@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:50:38.702Z",
+  "updatedAt": "2026-12-27T08:27:16.801Z",
   "snapshotRetrievedOn": "2026-11-04",
   "source": "Twitch Helix API (GitHub Actions)",
   "channels": {
@@ -24,7 +24,7 @@
       "followerChange30d": 328,
       "rank30d": "#238 (deutsche GTA-V-Kanäle)",
       "firstSeen": "2025-10-01",
-      "updatedAt": "2026-12-27T01:50:38.702Z",
+      "updatedAt": "2026-12-27T08:27:16.801Z",
       "source": "Twitch Helix API"
     },
     "sgt_buddie": {
@@ -48,7 +48,7 @@
       "followerChange30d": null,
       "rank30d": "N/A",
       "firstSeen": null,
-      "updatedAt": "2026-12-27T01:50:38.702Z",
+      "updatedAt": "2026-12-27T08:27:16.801Z",
       "source": "Twitch Helix API"
     }
   },
@@ -56,21 +56,21 @@
     "kevone2107": {
       "status": "OK",
       "data": {
-        "rank": 126109,
-        "minutes_streamed": 4218,
+        "rank": 129569,
+        "minutes_streamed": 3958,
         "avg_viewers": 13,
         "max_viewers": 25,
-        "hours_watched": 908,
+        "hours_watched": 860,
         "followers": 15,
         "followers_total": 758
       },
-      "checkedAt": "2026-12-27T01:50:38.702Z",
+      "checkedAt": "2026-12-27T08:27:16.801Z",
       "source": "https://twitchtracker.com/api/channels/summary/kevone2107"
     },
     "sgt_buddie": {
       "status": "OK",
       "data": {
-        "rank": 177963,
+        "rank": 178006,
         "minutes_streamed": 2445,
         "avg_viewers": 12,
         "max_viewers": 63,
@@ -78,7 +78,7 @@
         "followers": 20,
         "followers_total": 371
       },
-      "checkedAt": "2026-12-27T01:50:38.702Z",
+      "checkedAt": "2026-12-27T08:27:16.801Z",
       "source": "https://twitchtracker.com/api/channels/summary/sgt_buddie"
     }
   }

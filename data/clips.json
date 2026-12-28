@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:41:24.394Z",
+  "updatedAt": "2026-12-28T05:56:00.287Z",
   "clips": [
     {
       "id": "GracefulExuberantSalsifyNotLikeThis-NZJB8k-j6vNWJIrb",
@@ -28,6 +28,21 @@
       "created_at": "2026-12-22T21:03:36Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ab41614-26e0-4e19-bf55-f50fce3037a3/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 24,
+      "language": "de",
+      "streamer": "Sgt_Buddie"
+    },
+    {
+      "id": "TrappedCarelessDuckKeepo-BpPdNzMOane0okCs",
+      "url": "https://www.twitch.tv/sgt_buddie/clip/TrappedCarelessDuckKeepo-BpPdNzMOane0okCs",
+      "embed_url": "https://clips.twitch.tv/embed?clip=TrappedCarelessDuckKeepo-BpPdNzMOane0okCs",
+      "title": "Mad World :D",
+      "creator_name": "der_puder_baer",
+      "broadcaster_name": "Sgt_Buddie",
+      "game_name": "",
+      "view_count": 14,
+      "created_at": "2026-12-22T20:05:36Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9d1f1bac-01d4-42e0-a74c-916ff7de87a1/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 20,
       "language": "de",
       "streamer": "Sgt_Buddie"
     },

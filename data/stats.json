@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:35:55.755Z",
+  "updatedAt": "2026-12-31T11:37:50.950Z",
   "snapshotRetrievedOn": "2026-11-04",
   "source": "Twitch Helix API (GitHub Actions)",
   "channels": {
@@ -24,7 +24,7 @@
       "followerChange30d": 328,
       "rank30d": "#238 (deutsche GTA-V-Kanäle)",
       "firstSeen": "2025-10-01",
-      "updatedAt": "2026-12-31T03:35:55.755Z",
+      "updatedAt": "2026-12-31T11:37:50.950Z",
       "source": "Twitch Helix API"
     },
     "sgt_buddie": {
@@ -48,7 +48,7 @@
       "followerChange30d": null,
       "rank30d": "N/A",
       "firstSeen": null,
-      "updatedAt": "2026-12-31T03:35:55.755Z",
+      "updatedAt": "2026-12-31T11:37:50.950Z",
       "source": "Twitch Helix API"
     }
   },
@@ -56,29 +56,29 @@
     "kevone2107": {
       "status": "OK",
       "data": {
-        "rank": 116725,
-        "minutes_streamed": 4247,
-        "avg_viewers": 14,
-        "max_viewers": 33,
-        "hours_watched": 962,
-        "followers": 16,
-        "followers_total": 759
+        "rank": 89980,
+        "minutes_streamed": 5481,
+        "avg_viewers": 15,
+        "max_viewers": 40,
+        "hours_watched": 1386,
+        "followers": 20,
+        "followers_total": 763
       },
-      "checkedAt": "2026-12-31T03:35:55.755Z",
+      "checkedAt": "2026-12-31T11:37:50.950Z",
       "source": "https://twitchtracker.com/api/channels/summary/kevone2107"
     },
     "sgt_buddie": {
       "status": "OK",
       "data": {
-        "rank": 179019,
-        "minutes_streamed": 2150,
+        "rank": 141847,
+        "minutes_streamed": 3269,
         "avg_viewers": 13,
         "max_viewers": 63,
-        "hours_watched": 448,
-        "followers": 22,
-        "followers_total": 373
+        "hours_watched": 709,
+        "followers": 27,
+        "followers_total": 378
       },
-      "checkedAt": "2026-12-31T03:35:55.755Z",
+      "checkedAt": "2026-12-31T11:37:50.950Z",
       "source": "https://twitchtracker.com/api/channels/summary/sgt_buddie"
     }
   }
